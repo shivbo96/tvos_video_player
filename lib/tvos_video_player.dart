@@ -125,6 +125,7 @@ class NativeVideoPlayerView extends StatelessWidget {
     required this.onViewReady,
   });
 
+
   @override
   Widget build(BuildContext context) {
     return SizedBox.expand(
